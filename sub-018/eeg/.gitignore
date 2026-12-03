@@ -1,0 +1,10 @@
+
+venv/
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+*.fif
+*.eeg
+*.vhdr
+*.vmrk
+.ipynb_checkpoints/
